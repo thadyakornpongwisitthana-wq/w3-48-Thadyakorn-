@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "W3-30-Prmath",
-    "slug": "W3-30-Prmath",
+    "name": "W3-48-Thadyakorn",
+    "slug": "W3-48-Thadyakorn",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "w330prmath",
+    "scheme": "w348Thadyakorn",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
